@@ -1,1 +1,28 @@
-
+02/08/26 21:10:34 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): raw.githubusercontent.com:443
+02/08/26 21:10:34 - DEBUG - urllib3.connectionpool - [_make_request]: https://raw.githubusercontent.com:443 "GET /rdavydov/Twitch-Channel-Points-Miner-v2/master/TwitchChannelPointsMiner/__init__.py HTTP/1.1" 200 125
+02/08/26 21:10:34 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: Twitch Channel Points Miner v2-2.0.5 (fork by rdavydov)
+02/08/26 21:10:34 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: https://github.com/rdavydov/Twitch-Channel-Points-Miner-v2
+02/08/26 21:10:34 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: You are running version 2.0.5 of this script
+02/08/26 21:10:34 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: The latest version on GitHub is 2.0.7
+02/08/26 21:10:34 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [run]: Start session: '398e83ad-c717-442a-8def-73eb847b71fc'
+02/08/26 21:10:34 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [run]: Loading data for 2 streamers. Please wait...
+02/08/26 21:10:35 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): www.twitch.tv:443
+02/08/26 21:10:36 - DEBUG - urllib3.connectionpool - [_make_request]: https://www.twitch.tv:443 "GET / HTTP/1.1" 200 None
+02/08/26 21:10:36 - DEBUG - TwitchChannelPointsMiner.classes.Twitch - [update_client_version]: Client version: 0c21758c-d32d-4dc2-9732-67502e8be0ef
+02/08/26 21:10:36 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): gql.twitch.tv:443
+02/08/26 21:10:36 - DEBUG - urllib3.connectionpool - [_make_request]: https://gql.twitch.tv:443 "POST /gql HTTP/1.1" 200 137
+02/08/26 21:10:36 - DEBUG - TwitchChannelPointsMiner.classes.Twitch - [post_gql_request]: Data: {'operationName': 'GetIDFromLogin', 'variables': {'login': 'waffletrades_'}, 'extensions': {'persistedQuery': {'version': 1, 'sha256Hash': '94e82a7b1e3c21e186daa73ee2afc4b8f23bade1fbbff6fe8ac133f50a2f58ca'}}}, Status code: 200, Content: {"data":{"user":null},"extensions":{"durationMilliseconds":49,"requestID":"01KZ1TQR2TD612B925E8PPKE07","operationName":"GetIDFromLogin"}}
+02/08/26 21:10:36 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [run]: Streamer waffletrades_ does not exist
+02/08/26 21:10:37 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): www.twitch.tv:443
+02/08/26 21:10:37 - DEBUG - urllib3.connectionpool - [_make_request]: https://www.twitch.tv:443 "GET / HTTP/1.1" 200 None
+02/08/26 21:10:37 - DEBUG - TwitchChannelPointsMiner.classes.Twitch - [update_client_version]: Client version: 0c21758c-d32d-4dc2-9732-67502e8be0ef
+02/08/26 21:10:37 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): gql.twitch.tv:443
+02/08/26 21:10:38 - DEBUG - urllib3.connectionpool - [_make_request]: https://gql.twitch.tv:443 "POST /gql HTTP/1.1" 200 137
+02/08/26 21:10:38 - DEBUG - TwitchChannelPointsMiner.classes.Twitch - [post_gql_request]: Data: {'operationName': 'GetIDFromLogin', 'variables': {'login': 'imshayph'}, 'extensions': {'persistedQuery': {'version': 1, 'sha256Hash': '94e82a7b1e3c21e186daa73ee2afc4b8f23bade1fbbff6fe8ac133f50a2f58ca'}}}, Status code: 200, Content: {"data":{"user":null},"extensions":{"durationMilliseconds":23,"requestID":"01KZ1TQSJM5CHZWDSPP7FMGP8T","operationName":"GetIDFromLogin"}}
+02/08/26 21:10:38 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [run]: Streamer imshayph does not exist
+02/08/26 21:10:38 - DEBUG - TwitchChannelPointsMiner.classes.TwitchWebSocket - [send]: #0 - Send: {"type":"PING"}
+02/08/26 21:10:38 - DEBUG - TwitchChannelPointsMiner.classes.TwitchWebSocket - [send]: #0 - Send: {"type":"LISTEN","nonce":"gfKZUGFVZsoWIZ43W0uWGcj7ogqwXa","data":{"topics":["community-points-user-v1.1088946897"],"auth_token":"x8naxjty92cnrl9wftjftv75ot5kkx"}}
+02/08/26 21:10:38 - DEBUG - TwitchChannelPointsMiner.classes.TwitchWebSocket - [send]: #0 - Send: {"type":"PING"}
+02/08/26 21:10:38 - DEBUG - TwitchChannelPointsMiner.classes.WebSocketsPool - [on_message]: #0 - Received: { "type": "PONG" }
+02/08/26 21:10:38 - DEBUG - TwitchChannelPointsMiner.classes.WebSocketsPool - [on_message]: #0 - Received: {"type":"RESPONSE","error":"","nonce":"gfKZUGFVZsoWIZ43W0uWGcj7ogqwXa"}
+02/08/26 21:10:38 - DEBUG - TwitchChannelPointsMiner.classes.WebSocketsPool - [on_message]: #0 - Received: { "type": "PONG" }
